@@ -101,7 +101,6 @@ REQUIRED_USE="!minimal? (
 	?? ( elogind seatd systemd )
 	glx-dri? ( glx )"
 
-
 src_configure() {
 	# bug #835653
 	use x86 && replace-flags -Os -O2
