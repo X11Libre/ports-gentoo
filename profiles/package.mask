@@ -1,3 +1,7 @@
 # XLibre Xserver 25.2 beta series
 =x11-base/xlibre-server-25.2*
 =x11-base/xorg-server-25.2*
+
+# XLibre Xserver 25.3 beta series
+=x11-base/xlibre-server-25.3*
+=x11-base/xorg-server-25.3*
