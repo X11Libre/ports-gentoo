@@ -100,6 +100,10 @@ PATCHES=(
 	"${FILESDIR}"/nvidia-470-aur-patches/nvidia-470xx-fix-linux-7.2-part2.patch
 	"${FILESDIR}"/nvidia-470-aur-patches/nvidia-470xx-fix-linux-7.2-part3.patch
 	"${FILESDIR}"/nvidia-470-aur-patches/nvidia-470xx-fix-linux-7.3.patch
+	"${FILESDIR}"/nvidia-470-aur-patches/nvidia-470xx-fix-linux-7.4.patch
+	"${FILESDIR}"/nvidia-470-aur-patches/nvidia-470xx-fix-linux-7.5-part1.patch
+	"${FILESDIR}"/nvidia-470-aur-patches/nvidia-470xx-fix-linux-7.5-part2.patch
+	"${FILESDIR}"/nvidia-470-aur-patches/nvidia-470xx-fix-linux-7.5-part3.patch
 
 )
 
