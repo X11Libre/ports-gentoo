@@ -11,8 +11,8 @@ Subject: [PATCH 2/2] Tentative fix for NVIDIA 470.256.02 driver for Linux
 
 diff --git a/nvidia-drm/nvidia-dma-fence-helper.h b/nvidia-drm/nvidia-dma-fence-helper.h
 index 6221bf2..a884477 100644
---- a/nvidia-drm/nvidia-dma-fence-helper.h
-+++ b/nvidia-drm/nvidia-dma-fence-helper.h
+--- a/kernel/nvidia-drm/nvidia-dma-fence-helper.h
++++ b/kernel/nvidia-drm/nvidia-dma-fence-helper.h
 @@ -39,6 +39,7 @@
  #else
  #include <linux/dma-fence.h>
@@ -36,8 +36,8 @@ index 6221bf2..a884477 100644
  
 diff --git a/nvidia-drm/nvidia-drm-connector.c b/nvidia-drm/nvidia-drm-connector.c
 index c35c9ec..df624e0 100644
---- a/nvidia-drm/nvidia-drm-connector.c
-+++ b/nvidia-drm/nvidia-drm-connector.c
+--- a/kernel/nvidia-drm/nvidia-drm-connector.c
++++ b/kernel/nvidia-drm/nvidia-drm-connector.c
 @@ -223,10 +223,15 @@ static struct drm_connector_funcs nv_connector_funcs = {
      .dpms                   = drm_atomic_helper_connector_dpms,
  #endif
