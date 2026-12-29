@@ -12,8 +12,8 @@ Subject: [PATCH 1/2] Tentative fix for NVIDIA 470.256.02 driver for Linux
 
 diff --git a/common/inc/nv-procfs-utils.h b/common/inc/nv-procfs-utils.h
 index 6592c39..d2bfc11 100644
---- a/common/inc/nv-procfs-utils.h
-+++ b/common/inc/nv-procfs-utils.h
+--- a/kernel/common/inc/nv-procfs-utils.h
++++ b/kernel/common/inc/nv-procfs-utils.h
 @@ -15,6 +15,7 @@
  #ifdef CONFIG_PROC_FS
  #include <linux/proc_fs.h>
@@ -144,8 +144,8 @@ index 6592c39..d2bfc11 100644
  
 diff --git a/nvidia/nv-caps.c b/nvidia/nv-caps.c
 index ab2a852..b28a9ed 100644
---- a/nvidia/nv-caps.c
-+++ b/nvidia/nv-caps.c
+--- a/kernel/nvidia/nv-caps.c
++++ b/kernel/nvidia/nv-caps.c
 @@ -327,7 +327,7 @@ static void nv_cap_tables_init(void)
  }
  
@@ -220,8 +220,8 @@ index ab2a852..b28a9ed 100644
  /* forward declaration of g_nv_cap_drv_fops */
 diff --git a/nvidia/nv-procfs.c b/nvidia/nv-procfs.c
 index b0d7573..a512d7f 100644
---- a/nvidia/nv-procfs.c
-+++ b/nvidia/nv-procfs.c
+--- a/kernel/nvidia/nv-procfs.c
++++ b/kernel/nvidia/nv-procfs.c
 @@ -321,7 +321,7 @@ nv_procfs_open_registry(
          return retval;
      }
